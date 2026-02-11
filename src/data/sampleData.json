@@ -1,0 +1,352 @@
+{
+  "company": {
+    "name": "ERRAR",
+    "tagline": "Equipment Rental & Assembly Solutions",
+    "description": "ERRAR es una empresa líder en alquiler de equipos industriales y servicios de montaje. Contamos con amplia experiencia en el sector y un catálogo diverso de maquinaria de primera calidad.",
+    "mission": "Brindar soluciones integrales en alquiler de equipos con estándares de calidad superiores y servicio personalizado.",
+    "vision": "Ser la empresa de referencia en alquiler de equipos industriales en Latinoamérica.",
+    "contact": {
+      "phone": "+57 300 123 4567",
+      "email": "info@errar.com",
+      "address": "Calle Industrial 123, Bogotá, Colombia",
+      "whatsapp": "+573001234567"
+    },
+    "socialMedia": {
+      "facebook": "https://facebook.com/errar",
+      "instagram": "https://instagram.com/errar",
+      "linkedin": "https://linkedin.com/company/errar"
+    }
+  },
+  "equipment": [
+    {
+      "id": "eq-001",
+      "name": "Excavadora CAT 320",
+      "category": "Maquinaria Pesada",
+      "description": "Excavadora hidráulica de 20 toneladas con alcance máximo de 10 metros.",
+      "dailyRate": 350,
+      "weeklyRate": 2100,
+      "monthlyRate": 8000,
+      "available": true,
+      "image": "https://example.com/excavator.jpg",
+      "specifications": {
+        "weight": "20,000 kg",
+        "power": "164 HP",
+        "bucketCapacity": "1.2 m³"
+      }
+    },
+    {
+      "id": "eq-002",
+      "name": "Andamio Industrial",
+      "category": "Equipos de Acceso",
+      "description": "Sistema de andamios modulares para trabajos en altura.",
+      "dailyRate": 25,
+      "weeklyRate": 150,
+      "monthlyRate": 500,
+      "available": true,
+      "image": "https://example.com/scaffold.jpg",
+      "specifications": {
+        "height": "Hasta 30 metros",
+        "loadCapacity": "300 kg/m²",
+        "material": "Acero galvanizado"
+      }
+    },
+    {
+      "id": "eq-003",
+      "name": "Generador Industrial 500kVA",
+      "category": "Energía",
+      "description": "Planta de emergencia de alta potencia para eventos e industrias.",
+      "dailyRate": 200,
+      "weeklyRate": 1200,
+      "monthlyRate": 4500,
+      "available": true,
+      "image": "https://example.com/generator.jpg",
+      "specifications": {
+        "power": "500 kVA",
+        "fuel": "Diessel",
+        "autonomy": "24 horas"
+      }
+    },
+    {
+      "id": "eq-004",
+      "name": "Montacargas 5TN",
+      "category": "Movimiento de Carga",
+      "description": "Montacargas con capacidad de 5 toneladas para almacenes e industrias.",
+      "dailyRate": 150,
+      "weeklyRate": 900,
+      "monthlyRate": 3500,
+      "available": false,
+      "image": "https://example.com/forklift.jpg",
+      "specifications": {
+        "capacity": "5,000 kg",
+        "height": "4.5 metros",
+        "power": "GLP/Gasolina"
+      }
+    },
+    {
+      "id": "eq-005",
+      "name": "Plataforma Elevadora 20m",
+      "category": "Equipos de Acceso",
+      "description": "Plataforma articulada con alcance horizontal de 20 metros.",
+      "dailyRate": 280,
+      "weeklyRate": 1680,
+      "monthlyRate": 6500,
+      "available": true,
+      "image": "https://example.com/aerial-platform.jpg",
+      "specifications": {
+        "maxHeight": "20 metros",
+        "outreach": "12 metros",
+        "basketCapacity": "250 kg"
+      }
+    }
+  ],
+  "successStories": [
+    {
+      "id": "ss-001",
+      "title": "Montaje de Estructura Metálica - Centro Comercial Norte",
+      "client": "Constructora ABC",
+      "description": "Proyecto completo de montaje de estructura metálica de 500 toneladas para nuevo centro comercial.",
+      "duration": "3 meses",
+      "equipment": ["Excavadora CAT 320", "Plataforma Elevadora 20m", "Montacargas 5TN"],
+      "image": "https://example.com/project1.jpg"
+    },
+    {
+      "id": "ss-002",
+      "title": "Infraestructura para Planta Industrial",
+      "client": "Industrias XYZ",
+      "description": "Suministro e instalación de equipos para nueva planta de procesamiento.",
+      "duration": "2 meses",
+      "equipment": ["Generador Industrial 500kVA", "Andamio Industrial"],
+      "image": "https://example.com/project2.jpg"
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "port-001",
+      "client": "Empresa de Construcción Major",
+      "project": "Edificio Corporativo 15 pisos",
+      "services": ["Alquiler de excavadoras", "Montacargas", "Plataformas"],
+      "year": "2023"
+    },
+    {
+      "id": "port-002",
+      "client": "Industrias del Pacífico",
+      "project": "Mantenimiento Planta de Tratamiento",
+      "services": ["Andamios industriales", "Generadores", "Equipo de soldadura"],
+      "year": "2023"
+    },
+    {
+      "id": "port-003",
+      "client": "Grupo Eventos Colombia",
+      "project": "Montaje Feria Internacional",
+      "services": ["Plataformas elevadoras", "Generadores", "Iluminación"],
+      "year": "2024"
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset-001",
+      "name": "Excavadora CAT 320",
+      "serialNumber": "CAT320-2021-001",
+      "location": "Bodega Principal",
+      "responsiblePerson": "Carlos Martínez",
+      "status": "available",
+      "purchaseDate": "2021-05-15",
+      "value": 150000,
+      "condition": "good"
+    },
+    {
+      "id": "asset-002",
+      "name": "Generador 500kVA",
+      "serialNumber": "GEN500-2022-003",
+      "location": "Bodega Norte",
+      "responsiblePerson": "Ana Rodríguez",
+      "status": "rented",
+      "purchaseDate": "2022-01-20",
+      "value": 80000,
+      "condition": "excellent"
+    },
+    {
+      "id": "asset-003",
+      "name": "Plataforma Elevadora 20m",
+      "serialNumber": "PE20-2023-007",
+      "location": "Bodega Principal",
+      "responsiblePerson": "Carlos Martínez",
+      "status": "maintenance",
+      "purchaseDate": "2023-03-10",
+      "value": 95000,
+      "condition": "maintenance"
+    }
+  ],
+  "maintenanceContracts": [
+    {
+      "id": "mc-001",
+      "equipment": "Excavadora CAT 320",
+      "provider": "Servicios Técnicos CAT Colombia",
+      "startDate": "2023-01-01",
+      "endDate": "2024-12-31",
+      "type": "Preventivo y Correctivo",
+      "cost": 5000,
+      "status": "active"
+    },
+    {
+      "id": "mc-002",
+      "equipment": "Generador 500kVA",
+      "provider": "Mantenimiento Industrial S.A.S",
+      "startDate": "2023-06-01",
+      "endDate": "2024-05-31",
+      "type": "Preventivo",
+      "cost": 3000,
+      "status": "active"
+    }
+  ],
+  "assemblyServices": [
+    {
+      "id": "as-001",
+      "service": "Montaje de Estructura Metálica",
+      "client": "Constructora ABC",
+      "startDate": "2024-01-15",
+      "endDate": "2024-04-15",
+      "team": "Equipo Montaje A",
+      "status": "completed",
+      "value": 45000
+    },
+    {
+      "id": "as-002",
+      "service": "Instalación de Maquinaria Industrial",
+      "client": "Industrias XYZ",
+      "startDate": "2024-03-01",
+      "endDate": "2024-05-30",
+      "team": "Equipo Montaje B",
+      "status": "in_progress",
+      "value": 35000
+    }
+  ],
+  "purchaseOrders": [
+    {
+      "id": "po-001",
+      "supplier": "Caterpillar Colombia",
+      "date": "2024-01-10",
+      "items": ["Repuestos excavadora", "Filtros"],
+      "total": 12500,
+      "status": "approved",
+      "document": "PO-001-2024.pdf"
+    },
+    {
+      "id": "po-002",
+      "supplier": "Proveedores Industriales",
+      "date": "2024-02-05",
+      "items": ["Acero estructural", "Tornillería"],
+      "total": 28000,
+      "status": "pending",
+      "document": "PO-002-2024.pdf"
+    }
+  ],
+  "tickets": {
+    "maintenance": [
+      {
+        "id": "tm-001",
+        "equipment": "Plataforma Elevadora 20m",
+        "type": "Mantenimiento Preventivo",
+        "priority": "media",
+        "status": "open",
+        "createdDate": "2024-02-01",
+        "description": "Revisión general y cambio de aceites",
+        "assignedTo": "Técnico Carlos"
+      }
+    ],
+    "assembly": [
+      {
+        "id": "ta-001",
+        "project": "Instalación nuevo cliente",
+        "type": "Montaje de Equipo",
+        "priority": "alta",
+        "status": "assigned",
+        "createdDate": "2024-02-10",
+        "description": "Montaje de andamios para proyecto de construcción",
+        "assignedTo": "Equipo Montaje A"
+      }
+    ],
+    "support": [
+      {
+        "id": "ts-001",
+        "equipment": "Excavadora CAT 320",
+        "issue": "Fallo en sistema hidráulico",
+        "status": "in_progress",
+        "createdDate": "2024-02-08",
+        "reportedBy": "Carlos Martínez",
+        "resolution": "En proceso de diagnóstico"
+      }
+    ]
+  },
+  "rentedAssets": [
+    {
+      "id": "ra-001",
+      "equipmentId": "eq-001",
+      "equipmentName": "Excavadora CAT 320",
+      "client": "Constructora ABC",
+      "rentalStart": "2024-01-15",
+      "rentalEnd": "2024-03-15",
+      "assignedTechnician": "Carlos Martínez",
+      "status": "active",
+      "dailyRate": 350,
+      "totalValue": 21000
+    },
+    {
+      "id": "ra-002",
+      "equipmentId": "eq-003",
+      "equipmentName": "Generador Industrial 500kVA",
+      "client": "Eventos Norte",
+      "rentalStart": "2024-02-01",
+      "rentalEnd": "2024-02-15",
+      "assignedTechnician": "Ana Rodríguez",
+      "status": "active",
+      "dailyRate": 200,
+      "totalValue": 2800
+    }
+  ],
+  "maintenanceLogs": [
+    {
+      "id": "ml-001",
+      "equipmentId": "eq-001",
+      "date": "2024-01-15",
+      "type": "preventive",
+      "description": "Cambio de aceites y filtros",
+      "technician": "Carlos Martínez",
+      "cost": 500,
+      "nextMaintenance": "2024-04-15"
+    },
+    {
+      "id": "ml-002",
+      "equipmentId": "eq-003",
+      "date": "2024-02-01",
+      "type": "corrective",
+      "description": "Reparación sistema de combustible",
+      "technician": "Ana Rodríguez",
+      "cost": 1200,
+      "nextMaintenance": "2024-05-01"
+    }
+  ],
+  "kpis": {
+    "totalAssets": 15,
+    "availableAssets": 8,
+    "rentedAssets": 5,
+    "maintenanceAssets": 2,
+    "totalRevenue": 125000,
+    "monthlyRevenue": [
+      { "month": "Sep", "value": 18000 },
+      { "month": "Oct", "value": 22000 },
+      { "month": "Nov", "value": 25000 },
+      { "month": "Dic", "value": 28000 },
+      { "month": "Ene", "value": 32000 }
+    ],
+    "activeRentals": 5,
+    "pendingTickets": 3,
+    "monthlyMaintenance": [
+      { "month": "Sep", "value": 3000 },
+      { "month": "Oct", "value": 4500 },
+      { "month": "Nov", "value": 2800 },
+      { "month": "Dic", "value": 5200 },
+      { "month": "Ene", "value": 4100 }
+    ]
+  }
+}
